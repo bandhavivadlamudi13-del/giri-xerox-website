@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Giri Xerox | Printing, Xerox &amp; Binding in Shaikpet, Hyderabad</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Giri Xerox, Shaikpet, Hyderabad: photocopying, colour printing, scanning, lamination, spiral binding, flex printing and DTP at fair prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --yellow:#FFE24A; --paper:#FFFBE6; --blue:#1E3FA8; --red:#D9342B; --ink:#1B1B24; --muted:#555566; --line:#E4DCA8; --white:#fff;
+  --head:"Archivo Black","Arial Black",Impact,sans-serif;
+  --body:"Hind","Segoe UI",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--paper:#15151C;--ink:#F4F1E0;--muted:#B5B5C2;--line:#33333F;--white:#1F1F29;--blue:#8CA6FF;--red:#FF6B5F}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:var(--body);font-size:1.05rem;line-height:1.6;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:.4em}
+section{padding:64px 0}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--yellow);border-bottom:3px solid #1B1B24;padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;flex-wrap:wrap}
+.brand{font-family:var(--head);text-decoration:none;font-size:1.2rem;color:#1E3FA8}
+.brand b{color:#D9342B;font-weight:400}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:600;color:#1B1B24}
+nav ul a:hover{text-decoration:underline}
+
+/* hero */
+.hero{background:var(--yellow);color:#1B1B24;padding:48px 0 56px;border-bottom:3px solid #1B1B24}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.sign{font-family:var(--head);line-height:.92;letter-spacing:-.01em}
+.sign .g{display:block;color:#1E3FA8;font-size:clamp(3rem,11vw,6rem)}
+.sign .x{display:block;color:#D9342B;font-size:clamp(3.6rem,14vw,7.6rem)}
+.hero p.lead{font-size:1.25rem;max-width:30ch;margin:18px 0 24px;font-weight:500}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border:3px solid #1B1B24;border-radius:8px;font-weight:600;text-decoration:none;background:#fff;color:#1B1B24;cursor:pointer;font-family:var(--body);font-size:1rem}
+.btn.primary{background:#1E3FA8;color:#fff}
+.btn:hover{transform:translateY(-2px);box-shadow:0 3px 0 #1B1B24}
+.board{background:#fff;border:3px solid #1B1B24;border-radius:10px;padding:22px 24px;transform:rotate(1.5deg)}
+.board p{font-family:var(--head);font-size:clamp(1.3rem,4vw,1.75rem);line-height:1.35;margin:0}
+.board .c1{color:#1E3FA8}.board .c2{color:#D9342B}.board .c3{color:#B07A00}.board .c4{color:#2E7D32}
+.board small{display:block;margin-top:10px;font-size:.9rem;color:#555566;font-family:var(--body)}
+
+/* services */
+.sub{color:var(--muted);max-width:60ch;margin:0 0 32px}
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.svc{background:var(--white);border:2px solid var(--ink);border-radius:8px;padding:20px}
+.svc h3{font-size:1.15rem;margin-bottom:8px;color:var(--blue)}
+.svc p{margin:0;color:var(--muted);font-size:1rem}
+.svc:nth-child(3n+2) h3{color:var(--red)}
+.note{margin-top:28px;padding:16px 20px;border-left:6px solid var(--red);background:var(--white)}
+
+/* about */
+.about{background:var(--white);border-block:2px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{max-width:62ch}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.facts li{padding:14px 16px;border:2px solid var(--ink);border-radius:8px;background:var(--paper)}
+.facts strong{display:block;font-family:var(--head);font-weight:400;color:var(--blue)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.gallery figure{margin:0;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:var(--white)}
+.gallery img{display:block;width:100%;height:230px;object-fit:cover}
+.gallery figcaption{padding:10px 14px;font-size:.95rem;color:var(--muted)}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+blockquote{margin:0;padding:20px;background:var(--white);border:2px solid var(--ink);border-radius:8px}
+blockquote p{margin:0 0 10px}
+cite{font-style:normal;font-weight:600;color:var(--muted);font-size:.95rem}
+
+/* contact */
+.contact{background:var(--yellow);color:#1B1B24;border-top:3px solid #1B1B24}
+.contact .sub{color:#3a3a44}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.info p{margin:0 0 14px}
+.info strong{display:block;font-family:var(--head);font-weight:400}
+form{background:#fff;border:3px solid #1B1B24;border-radius:10px;padding:22px;display:grid;gap:14px}
+label{font-weight:600;display:grid;gap:5px}
+input,select,textarea{font:inherit;padding:10px 12px;border:2px solid #1B1B24;border-radius:6px;background:#fff;color:#1B1B24;width:100%}
+textarea{min-height:100px;resize:vertical}
+.hint{font-size:.9rem;color:#555566;margin:0}
+footer{padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));background:#1B1B24;color:#F4F1E0;font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:760px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .board{transform:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#top">GIRI <b>XEROX</b></a>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="sign"><span class="g">GIRI</span><span class="x">XEROX</span></h1>
+      <p class="lead">Fast, affordable printing and document services in Shaikpet, Hyderabad.</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:+919866557005">Call 098665 57005</a>
+        <a class="btn" href="#contact">Send your print job</a>
+      </div>
+    </div>
+    <div class="board" aria-label="Services at a glance">
+      <p class="c1">Colour print</p>
+      <p class="c2">Colour xerox</p>
+      <p class="c1">Scanning</p>
+      <p class="c2">Spiral binding</p>
+      <p class="c4">Lamination</p>
+      <p class="c3">Flex &amp; standees</p>
+      <small>Open today until 10:30 PM</small>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="sub">Bring your files or originals. We handle printing, copying and finishing in one stop.</p>
+    <div class="services">
+      <div class="svc"><h3>Black &amp; white photocopying</h3><p>Quick, clean copies for notes, forms and documents.</p></div>
+      <div class="svc"><h3>Colour printing &amp; xerox</h3><p>Sharp colour prints and copies for reports, posters and assignments.</p></div>
+      <div class="svc"><h3>Document scanning</h3><p>Scan originals to a digital file you can email or save.</p></div>
+      <div class="svc"><h3>Lamination</h3><p>Protect certificates and ID documents such as Aadhaar and driving licences.</p></div>
+      <div class="svc"><h3>Spiral binding</h3><p>Neat binding for project reports, thesis copies and notes.</p></div>
+      <div class="svc"><h3>ID card printing</h3><p>Printed ID cards for students, staff and events.</p></div>
+      <div class="svc"><h3>Flex banners &amp; standees</h3><p>Large-format printing for shops, events and announcements.</p></div>
+      <div class="svc"><h3>DTP &amp; documentation</h3><p>Typing, layout and document preparation with attention to detail.</p></div>
+      <div class="svc"><h3>Online document printing</h3><p>Send your file in advance and collect it printed.</p></div>
+    </div>
+    <p class="note">Printing more than 100 copies? Customers say Giri can offer a lower rate on larger counts. Ask for a quote.</p>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div>
+      <h2>About Giri Xerox</h2>
+      <p>Giri Xerox is a friendly neighbourhood print shop on Lanco Hills Road, Shaikpet. Students, teachers, office staff and business owners come here for quick printing, copying and binding.</p>
+      <p>Our focus is simple: fair prices, good quality, fast service and happy customers. Some people have been coming to us for years, and we plan to keep earning that trust, with online ordering and more digital services next.</p>
+    </div>
+    <ul class="facts">
+      <li><strong>Who we serve</strong>Students, teachers, office employees and business owners.</li>
+      <li><strong>Our promise</strong>Affordable prices, quality printing, quick turnaround.</li>
+      <li><strong>Equipment</strong>Photocopiers, printers, scanners, lamination and binding machines.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>Inside the shop</h2>
+    <p class="sub">Add your photos to the <code>images</code> folder using the file names below.</p>
+    <div class="gallery">
+      <figure><img src="images/shopfront.png" alt="Giri Xerox shopfront with yellow signboard" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Our shopfront</figcaption></figure>
+      <figure><img src="images/copiers.png" alt="Three Canon photocopiers inside the shop" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Photocopiers</figcaption></figure>
+      <figure><img src="images/binding.png" alt="Binding and cutting equipment" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Binding and cutting</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <p class="sub">Taken from public Google reviews.</p>
+    <div class="reviews">
+      <blockquote><p>Quick, high-quality prints at reasonable prices, with friendly and helpful staff.</p><cite>Lalitha S., customer for 8 years</cite></blockquote>
+      <blockquote><p>Best place for Xerox, flex printing and various other printing options in this area.</p><cite>Pushyamitra G.</cite></blockquote>
+      <blockquote><p>Perfect and reliable work like project reports, laminating and xerox.</p><cite>Kumar N.</cite></blockquote>
+      <blockquote><p>Very customer friendly. Giri and his team go all out to help their customers.</p><cite>Srinivasa G.</cite></blockquote>
+      <blockquote><p>Excellent and good quality work with reasonable and affordable prices.</p><cite>Karnati P.</cite></blockquote>
+      <blockquote><p>Attention to detail on DTP work is outstanding.</p><cite>Pavankumar P.</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Visit or message us</h2>
+    <p class="sub">Fill in the form and your message opens in WhatsApp, ready to send to the shop.</p>
+    <div class="contact-grid">
+      <div class="info">
+        <p><strong>Address</strong>OU Colony, Shaikpet, Lanco Hills Road,<br>Hyderabad, Telangana 500089</p>
+        <p><strong>Phone</strong><a href="tel:+919866557005">098665 57005</a></p>
+        <p><strong>Hours</strong>Closes at 10:30 PM. Please call to confirm opening time.</p>
+        <p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Giri+Xerox+Shaikpet+Hyderabad" target="_blank" rel="noopener">Open in Google Maps</a></p>
+      </div>
+      <form id="enquiry">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Service needed
+          <select name="service">
+            <option>Black &amp; white photocopying</option>
+            <option>Colour printing / xerox</option>
+            <option>Scanning</option>
+            <option>Lamination</option>
+            <option>Spiral binding</option>
+            <option>ID card printing</option>
+            <option>Flex banner / standee</option>
+            <option>DTP / documentation</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Details (pages, copies, size)<textarea name="details" required></textarea></label>
+        <button class="btn primary" type="submit">Send on WhatsApp</button>
+        <p class="hint">This opens WhatsApp with your message. Nothing is stored on this website.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Giri Xerox, Shaikpet, Hyderabad</span>
+    <span>Website built as a student project with the owner's permission.</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('enquiry').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = e.target;
+  var msg = 'Hello Giri Xerox, I am ' + f.name.value + '.\nService: ' + f.service.value + '\nDetails: ' + f.details.value;
+  window.open('https://wa.me/919866557005?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
